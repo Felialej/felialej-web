@@ -15,6 +15,8 @@ Abre `index.html` en el navegador o sirve esta carpeta con un servidor local. Po
 
 El nombre pequeño del encabezado se oculta en la parte superior y aparece cuando hay desplazamiento. El menú permanece disponible. Spotify se carga solamente al pulsar «Abrir reproductor»; la reproducción depende del servicio y del navegador. Los enlaces a plataformas siguen disponibles sin JavaScript.
 
+Al abrir, recargar o volver a la página, la vista comienza arriba. Los fragmentos de entrada como `#musica` se retiran conservando los parámetros del enlace. La navegación entre secciones durante la visita y la posición al cerrar el selector siguen funcionando.
+
 «Escucha aquí», tanto en el inicio como en el menú, abre un selector de Spotify, Apple Music, YouTube y Deezer con el fondo difuminado. Cada opción abre el perfil oficial en otra pestaña. Se cierra con la X, Escape o tocando fuera, y devuelve el foco y la posición de la página. Sin JavaScript o sin soporte de diálogo, el enlace sigue llevando a la sección de música.
 
 La imagen de Origen usa el material existente del proyecto. La sección «Detrás de todo» muestra el retrato original en blanco y negro, con cierre centrado y bordes fundidos con el fondo. El botón de contacto abre el Instagram oficial; puede cambiarse cuando se defina un correo para colaboraciones.

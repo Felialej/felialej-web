@@ -38,7 +38,19 @@
   updateHeader();
 
   window.addEventListener("scroll", scheduleHeaderUpdate, { passive: true });
-  window.addEventListener("pageshow", scheduleHeaderUpdate);
+  const resetPageView = () => {
+    const previousBehavior = document.documentElement.style.scrollBehavior;
+    document.documentElement.style.scrollBehavior = "auto";
+    if (window.location.hash) {
+      window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search);
+    }
+    setMenuOpen(false);
+    window.scrollTo(0, 0);
+    document.documentElement.style.scrollBehavior = previousBehavior;
+    updateHeader();
+  };
+
+  window.addEventListener("pageshow", resetPageView);
   menuButton.addEventListener("click", () => {
     setMenuOpen(menuButton.getAttribute("aria-expanded") !== "true");
   });
@@ -150,6 +162,7 @@
     });
 
     platformDialog.addEventListener("close", restorePlatformPage);
+    window.addEventListener("pagehide", closePlatformDialog);
   }
 
   playerButton.addEventListener("click", () => {
