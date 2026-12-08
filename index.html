@@ -1,124 +1,111 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="no-js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
+  <meta name="theme-color" content="#05091f" />
+  <meta name="description" content="Felialej. Expresado en acordes y letras. Descubre su universo y escucha su música en las plataformas oficiales." />
   <title>Felialej | Expresado en acordes y letras</title>
-  <meta
-    name="description"
-    content="Felialej. Expresado en acordes y letras. Escucha su música y síguelo en plataformas oficiales."
-  />
-
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="preload" as="image" href="assets/img/optimized/portrait-768.webp" imagesrcset="assets/img/optimized/portrait-480.webp 480w, assets/img/optimized/portrait-768.webp 768w, assets/img/optimized/portrait-1023.webp 1023w" imagesizes="(min-width: 960px) 640px, 100vw" />
+  <link rel="preconnect" href="https://use.typekit.net" crossorigin />
+  <link rel="stylesheet" href="https://use.typekit.net/apq6ltm.css" />
+  <link rel="stylesheet" href="https://use.typekit.net/qyp1foj.css" />
   <link rel="stylesheet" href="styles.css" />
-
-  <!-- Iconos de plataformas -->
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-  />
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-  <!-- Fondo visual -->
-  <div class="background-effects" aria-hidden="true">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M7 3.5v17l14-8.5z" fill="currentColor" /></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m4 8 8 8 8-8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></symbol>
+    <symbol id="icon-spotify" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor" /><g fill="none" stroke="var(--night)" stroke-linecap="round"><path d="M5.5 9c4-1.2 8.5-.8 12.8 1.3" stroke-width="1.8" /><path d="M6.3 12.4c3.5-1 7.5-.5 10.8 1.2" stroke-width="1.5" /><path d="M7 15.5c2.9-.7 5.7-.3 8.8 1.1" stroke-width="1.4" /></g></symbol>
+    <symbol id="icon-apple" viewBox="0 0 24 24"><path d="M16.8 2c.1 1.5-.9 3.2-2.1 4.1-.8.6-1.7.9-2.5.8-.1-1.3.5-2.8 1.5-3.7A5 5 0 0 1 16.8 2Zm3.5 15.4c-.5 1.2-.8 1.8-1.5 2.9-.9 1.3-2.1 2.9-3.6 2.9-1.3 0-1.7-.8-3.4-.8s-2.2.8-3.5.8c-1.5 0-2.6-1.4-3.5-2.7-2.6-3.9-2.9-8.4-1.3-10.8 1.1-1.7 2.9-2.6 4.6-2.6 1.4 0 2.4.8 3.6.8s1.9-.8 3.6-.8c1.4 0 3 .8 4 2.1-3.5 1.9-2.9 6.8 1 8.2Z" fill="currentColor" /></symbol>
+    <symbol id="icon-youtube" viewBox="0 0 24 24"><path d="M23 7.1a3 3 0 0 0-2.1-2.2C19 4.4 12 4.4 12 4.4s-7 0-8.9.5A3 3 0 0 0 1 7.1 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.9 3 3 0 0 0 2.1 2.2c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.2 31 31 0 0 0 .5-4.9 31 31 0 0 0-.5-4.9Z" fill="currentColor" /><path d="m10 8.5 6 3.5-6 3.5z" fill="var(--night)" /></symbol>
+    <symbol id="icon-deezer" viewBox="0.837891 0 48 48"><path fill-rule="evenodd" clip-rule="evenodd" d="M41.0955 7.32313C41.5396 4.74914 42.1912 3.13054 42.913 3.12744H42.9146C44.2606 3.13208 45.3517 8.7454 45.3517 15.6759C45.3517 22.6063 44.259 28.2243 42.9115 28.2243C42.3591 28.2243 41.8494 27.2704 41.4389 25.6719C40.7903 31.5233 39.4443 35.5459 37.8862 35.5459C36.6806 35.5459 35.5986 33.1296 34.8722 29.3188C34.3762 36.5662 33.1279 41.708 31.6689 41.708C30.7533 41.708 29.9185 39.6705 29.3005 36.3529C28.5573 43.2014 26.8405 48 24.8382 48C22.836 48 21.1162 43.2029 20.376 36.3529C19.7625 39.6705 18.9278 41.708 18.0075 41.708C16.5486 41.708 15.3033 36.5662 14.8043 29.3188C14.0779 33.1296 12.999 35.5459 11.7903 35.5459C10.2337 35.5459 8.88621 31.5249 8.23763 25.6719C7.83017 27.2751 7.31741 28.2243 6.76497 28.2243C5.41745 28.2243 4.32478 22.6063 4.32478 15.6759C4.32478 8.7454 5.41745 3.12744 6.76497 3.12744C7.48833 3.12744 8.13538 4.75068 8.58405 7.32313C9.30283 2.88473 10.4703 0 11.7903 0C13.3576 0 14.7158 4.07975 15.3583 10.0038C15.987 5.69216 16.9408 2.94348 18.0091 2.94348C19.5061 2.94348 20.7789 8.34964 21.2505 15.8908C22.1371 12.0243 23.4205 9.59876 24.8413 9.59876C26.2621 9.59876 27.5455 12.0259 28.4306 15.8908C28.9037 8.34964 30.1749 2.94348 31.672 2.94348C32.7387 2.94348 33.691 5.69216 34.3228 10.0038C34.9637 4.07975 36.3219 0 37.8892 0C39.2047 0 40.3767 2.88628 41.0955 7.32313ZM0.837891 14.4417C0.837891 11.3436 1.45748 8.83142 2.22204 8.83142C2.9866 8.83142 3.60619 11.3436 3.60619 14.4417C3.60619 17.5397 2.9866 20.0519 2.22204 20.0519C1.45748 20.0519 0.837891 17.5397 0.837891 14.4417ZM46.0693 14.4417C46.0693 11.3436 46.6888 8.83142 47.4534 8.83142C48.218 8.83142 48.8376 11.3436 48.8376 14.4417C48.8376 17.5397 48.218 20.0519 47.4534 20.0519C46.6888 20.0519 46.0693 17.5397 46.0693 14.4417Z" fill="currentColor"/></symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4.2" /></g><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" /></symbol>
+    <symbol id="icon-tiktok" viewBox="0 0 24 24"><path d="M14 2h3c.3 2.8 1.9 4.4 4.5 4.8v3a9 9 0 0 1-4.5-1.5v7.3a6.3 6.3 0 1 1-5.2-6.2v3.1a3.2 3.2 0 1 0 2.2 3.1Z" fill="currentColor" /></symbol>
+  </svg>
 
-  <!-- Cursor personalizado -->
-  <div class="cursor" aria-hidden="true"></div>
-  <div class="cursor-glow" aria-hidden="true"></div>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
 
-  <main class="hub-page">
-    <section class="hub-card" aria-label="Enlaces oficiales de Felialej">
-      <div class="hub-content">
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="header-brand" href="#inicio" aria-label="Felialej, volver al inicio">FELIALEJ</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-menu" hidden>
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-menu" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#musica">Escucha aquí</a>
+        <a href="#sobre-mi">Detrás de todo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
 
-        <h1 class="artist-name">FELIALEJ</h1>
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="artist-name" tabindex="-1">
+      <img class="hero-portrait" src="assets/img/optimized/portrait-768.webp" srcset="assets/img/optimized/portrait-480.webp 480w, assets/img/optimized/portrait-768.webp 768w, assets/img/optimized/portrait-1023.webp 1023w" sizes="(min-width: 960px) 640px, 100vw" width="1023" height="1537" alt="Felialej con gafas oscuras y chaqueta negra, iluminado en azul y violeta" fetchpriority="high" />
+      <div class="hero-content">
+        <div class="hero-copy">
+          <h1 class="artist-name" id="artist-name">FELIALEJ</h1>
+          <p class="tagline">Expresado en acordes y letras</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#musica"><span class="button-play" aria-hidden="true"><svg class="icon"><use href="#icon-play" /></svg></span><span>Escucha aquí</span></a>
+          <a class="scroll-cue" href="#musica" aria-label="Descubrir mi música"><svg class="icon" aria-hidden="true"><use href="#icon-chevron" /></svg></a>
+        </div>
+      </div>
+    </section>
 
-        <p class="tagline">Expresado en acordes y letras</p>
+    <section class="section music-section" id="musica" aria-label="Música de Felialej" tabindex="-1">
+      <div class="release">
+        <div class="release-visual"><img class="release-art" src="assets/img/optimized/origen-720.webp" alt="Una calle al anochecer bajo un cielo azul y violeta, imagen de Origen" width="720" height="720" loading="lazy" decoding="async" /></div>
+        <div class="player-area">
+          <button class="player-launch" id="load-player" type="button" aria-controls="spotify-player"><span class="play-circle"><svg class="icon" aria-hidden="true"><use href="#icon-play" /></svg></span><span>Abrir reproductor</span><span class="player-service"><svg class="icon" aria-hidden="true"><use href="#icon-spotify" /></svg>Spotify</span></button>
+          <div class="spotify-player" id="spotify-player" hidden></div>
+          <p class="sr-only" id="player-status" role="status"></p>
+        </div>
+        <div class="streaming-links" aria-label="Escuchar en plataformas">
+          <a class="button button-outline" href="https://open.spotify.com/intl-es/artist/2t1Gy01LImkqYBTwyTartn" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-spotify" /></svg>Spotify</a>
+          <a class="button button-outline" href="https://music.apple.com/us/artist/felialej/1645318756" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-apple" /></svg>Apple Music</a>
+          <a class="button button-outline" href="https://www.youtube.com/@FelialejOficial" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-youtube" /></svg>YouTube</a>
+        </div>
+      </div>
 
-        <div class="platform-grid">
-          <a
-            href="https://open.spotify.com/intl-es/artist/2t1Gy01LImkqYBTwyTartn?si=nK4iIxqYTCyqvPfP6fFDLw"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="platform-link primary"
-            aria-label="Escuchar a Felialej en Spotify"
-          >
-            <span class="platform-icon"><i class="fa-brands fa-spotify"></i></span>
-            <span class="platform-name">Spotify</span>
-            <span class="platform-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+      <div class="explore">
+        <h2>También escucha en</h2>
+        <div class="explore-grid">
+          <a class="explore-link" href="https://www.youtube.com/@FelialejOficial" target="_blank" rel="noopener noreferrer">
+            <div class="platform-visual" aria-hidden="true"><svg class="platform-logo" viewBox="0 0 24 24"><use href="#icon-youtube" /></svg></div>
+            <span>YouTube<svg class="icon" aria-hidden="true"><use href="#icon-arrow" /></svg></span>
           </a>
-
-          <a
-            href="https://music.apple.com/us/artist/felialej/1645318756"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="platform-link primary"
-            aria-label="Escuchar a Felialej en Apple Music"
-          >
-            <span class="platform-icon"><i class="fa-brands fa-apple"></i></span>
-            <span class="platform-name">Apple Music</span>
-            <span class="platform-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-          </a>
-
-          <a
-            href="https://www.youtube.com/@FelialejOficial"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="platform-link primary"
-            aria-label="Ver a Felialej en YouTube"
-          >
-            <span class="platform-icon"><i class="fa-brands fa-youtube"></i></span>
-            <span class="platform-name">YouTube</span>
-            <span class="platform-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-          </a>
-
-          <a
-            href="https://www.instagram.com/felialej_/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="platform-link"
-            aria-label="Seguir a Felialej en Instagram"
-          >
-            <span class="platform-icon"><i class="fa-brands fa-instagram"></i></span>
-            <span class="platform-name">Instagram</span>
-            <span class="platform-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-          </a>
-
-          <a
-            href="https://www.tiktok.com/@felialej/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="platform-link"
-            aria-label="Seguir a Felialej en TikTok"
-          >
-            <span class="platform-icon"><i class="fa-brands fa-tiktok"></i></span>
-            <span class="platform-name">TikTok</span>
-            <span class="platform-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-          </a>
-
-          <a
-            href="https://www.deezer.com/br/artist/183437787"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="platform-link"
-            aria-label="Escuchar a Felialej en Deezer"
-          >
-            <span class="platform-icon"><i class="fa-brands fa-deezer"></i></span>
-            <span class="platform-name">Deezer</span>
-            <span class="platform-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          <a class="explore-link" href="https://www.deezer.com/br/artist/183437787" target="_blank" rel="noopener noreferrer">
+            <div class="platform-visual" aria-hidden="true"><svg class="platform-logo" viewBox="0.837891 0 48 48"><use href="#icon-deezer" /></svg></div>
+            <span>Deezer<svg class="icon" aria-hidden="true"><use href="#icon-arrow" /></svg></span>
           </a>
         </div>
+      </div>
+    </section>
 
-        <p class="origin-signature">Origen</p>
+    <section class="section about-section" id="sobre-mi" aria-labelledby="about-title" tabindex="-1">
+      <div class="about-content">
+        <h2 class="section-title" id="about-title">Detrás de todo</h2>
+        <div class="about-visual"><img class="about-portrait" src="assets/img/optimized/portrait-bw-900.webp" srcset="assets/img/optimized/portrait-bw-480.webp 480w, assets/img/optimized/portrait-bw-900.webp 900w" sizes="(min-width: 388px) 340px, calc(100vw - 44px)" alt="Felialej de perfil con gafas y chaqueta negra, retratado en blanco y negro" width="900" height="1200" loading="lazy" decoding="async" /></div>
+      </div>
+      <div class="contact" id="contacto" tabindex="-1">
+        <a class="button button-outline contact-button" href="https://www.instagram.com/felialej_/" target="_blank" rel="noopener noreferrer" aria-label="Contacto con Felialej por Instagram">Contacto<svg class="icon" aria-hidden="true"><use href="#icon-arrow" /></svg></a>
+        <div class="social-links" aria-label="Redes sociales">
+          <a href="https://www.instagram.com/felialej_/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-instagram" /></svg>Instagram</a>
+          <a href="https://www.tiktok.com/@felialej/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-tiktok" /></svg>TikTok</a>
+          <a href="https://www.youtube.com/@FelialejOficial" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-youtube" /></svg>YouTube</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <script src="script.js"></script>
+  <footer class="site-footer"><a href="#inicio" aria-label="Volver al inicio">FELIALEJ</a></footer>
 </body>
 </html>
