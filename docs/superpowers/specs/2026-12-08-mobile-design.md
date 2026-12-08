@@ -23,3 +23,8 @@ Se eligió un resplandor violeta que se desvanece por todos sus extremos, en lug
 ## Cierre centrado en móvil y escritorio
 
 El usuario eligió la propuesta A, Cierre centrado, y pidió aplicarla también en celular. Referencia aprobada: C:/Users/USUARIO/.codex/generated_images/01a25629-c05d-7383-9af2-d3ca6e3a07ee/exec-f13b8671-4506-4d10-a337-2aecd9851deb.png, panel A. Título Detrás de todo centrado y del mismo tamaño que También escucha en; fotografía original en blanco y negro con bordes fundidos; botón Contacto redondeado sobre el fundido inferior; redes agrupadas debajo y marca del pie próxima. No se añaden textos. Se conservan los enlaces, la accesibilidad y la elección actual del usuario para el encabezado.
+
+
+## Selector de plataformas al pulsar Escucha aquí
+
+El usuario pide desplegar todas las plataformas al pulsar Escucha aquí, difuminando el fondo y permitiendo elegir un destino. Se usan Spotify, Apple Music, YouTube y Deezer con las URLs oficiales que ya existen en la página. El acceso del inicio y el del menú abren el mismo selector. Ventana modal azul noche con acentos lavanda, fondo oscurecido y blur fuerte, cuatro filas grandes con logos y flechas y cierre con X, Escape o toque fuera. Se conserva la posición de scroll y el foco al cerrar; enlaces directos en nueva pestaña, como los accesos actuales. Sin JavaScript o sin soporte de diálogo se mantiene el enlace a la sección de música. El reproductor diferido y los enlaces de esa sección se conservan.

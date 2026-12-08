@@ -38,7 +38,7 @@
       </button>
       <nav class="site-nav" id="site-menu" aria-label="Navegación principal">
         <a href="#inicio">Inicio</a>
-        <a href="#musica">Escucha aquí</a>
+        <a href="#musica" data-platform-picker>Escucha aquí</a>
         <a href="#sobre-mi">Detrás de todo</a>
         <a href="#contacto">Contacto</a>
       </nav>
@@ -54,7 +54,7 @@
           <p class="tagline">Expresado en acordes y letras</p>
         </div>
         <div class="hero-actions">
-          <a class="button button-primary" href="#musica"><span class="button-play" aria-hidden="true"><svg class="icon"><use href="#icon-play" /></svg></span><span>Escucha aquí</span></a>
+          <a class="button button-primary" href="#musica" data-platform-picker><span class="button-play" aria-hidden="true"><svg class="icon"><use href="#icon-play" /></svg></span><span>Escucha aquí</span></a>
           <a class="scroll-cue" href="#musica" aria-label="Descubrir mi música"><svg class="icon" aria-hidden="true"><use href="#icon-chevron" /></svg></a>
         </div>
       </div>
@@ -107,5 +107,17 @@
   </main>
 
   <footer class="site-footer"><a href="#inicio" aria-label="Volver al inicio">FELIALEJ</a></footer>
+  <dialog class="platform-picker" id="platform-picker" aria-labelledby="platform-picker-title">
+    <div class="platform-picker-header">
+      <h2 id="platform-picker-title">Elige tu plataforma</h2>
+      <button class="platform-picker-close" type="button" aria-label="Cerrar selector de plataformas" data-platform-close><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg></button>
+    </div>
+    <div class="platform-picker-options">
+      <a class="platform-choice" href="https://open.spotify.com/intl-es/artist/2t1Gy01LImkqYBTwyTartn" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-spotify" /></svg><span>Spotify</span><svg class="icon platform-choice-arrow" aria-hidden="true"><use href="#icon-arrow" /></svg></a>
+      <a class="platform-choice" href="https://music.apple.com/us/artist/felialej/1645318756" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-apple" /></svg><span>Apple Music</span><svg class="icon platform-choice-arrow" aria-hidden="true"><use href="#icon-arrow" /></svg></a>
+      <a class="platform-choice" href="https://www.youtube.com/@FelialejOficial" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-youtube" /></svg><span>YouTube</span><svg class="icon platform-choice-arrow" aria-hidden="true"><use href="#icon-arrow" /></svg></a>
+      <a class="platform-choice" href="https://www.deezer.com/br/artist/183437787" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-deezer" /></svg><span>Deezer</span><svg class="icon platform-choice-arrow" aria-hidden="true"><use href="#icon-arrow" /></svg></a>
+    </div>
+  </dialog>
 </body>
 </html>
