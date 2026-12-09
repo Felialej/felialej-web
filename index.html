@@ -42,7 +42,7 @@
       </button>
       <nav class="site-nav" id="site-menu" aria-label="Navegación principal">
         <a href="#inicio">Inicio</a>
-        <a href="#musica" data-platform-picker>Escucha aquí</a>
+        <a class="listen-attention" href="#musica" data-platform-picker>Escucha aquí</a>
         <a href="#sobre-mi">Detrás de todo</a>
         <a href="#contacto">Contacto</a>
       </nav>
@@ -58,7 +58,7 @@
           <p class="tagline">Expresado en acordes y letras</p>
         </div>
         <div class="hero-actions">
-          <a class="button button-primary" href="#musica" data-platform-picker><span class="button-play" aria-hidden="true"><svg class="icon"><use href="#icon-play" /></svg></span><span>Escucha aquí</span></a>
+          <a class="button button-primary listen-attention" href="#musica" data-platform-picker><span class="button-play" aria-hidden="true"><svg class="icon"><use href="#icon-play" /></svg></span><span>Escucha aquí</span></a>
           <a class="scroll-cue" href="#musica" aria-label="Descubrir mi música"><svg class="icon" aria-hidden="true"><use href="#icon-chevron" /></svg></a>
         </div>
       </div>
@@ -68,7 +68,7 @@
       <div class="release">
         <div class="release-visual"><img class="release-art" src="assets/img/optimized/origen-720.webp" alt="Una calle al anochecer bajo un cielo azul y violeta, imagen de Origen" width="720" height="720" loading="lazy" decoding="async" /></div>
         <div class="player-area">
-          <button class="player-launch" id="load-player" type="button" aria-controls="spotify-player"><span class="play-circle"><svg class="icon" aria-hidden="true"><use href="#icon-play" /></svg></span><span>Abrir reproductor</span><span class="player-service"><svg class="icon" aria-hidden="true"><use href="#icon-spotify" /></svg>Spotify</span></button>
+          <button class="player-launch listen-attention" id="load-player" type="button" aria-controls="spotify-player"><span class="play-circle"><svg class="icon" aria-hidden="true"><use href="#icon-play" /></svg></span><span>Abrir reproductor</span><span class="player-service"><svg class="icon" aria-hidden="true"><use href="#icon-spotify" /></svg>Spotify</span></button>
           <div class="spotify-player" id="spotify-player" hidden></div>
           <p class="sr-only" id="player-status" role="status"></p>
         </div>
@@ -95,16 +95,23 @@
     </section>
 
     <section class="section about-section" id="sobre-mi" aria-labelledby="about-title" tabindex="-1">
-      <div class="about-content">
-        <h2 class="section-title" id="about-title">Detrás de todo</h2>
-        <div class="about-visual"><img class="about-portrait" src="assets/img/optimized/portrait-bw-900.webp" srcset="assets/img/optimized/portrait-bw-480.webp 480w, assets/img/optimized/portrait-bw-900.webp 900w" sizes="(min-width: 388px) 340px, calc(100vw - 44px)" alt="Felialej de perfil con gafas y chaqueta negra, retratado en blanco y negro" width="900" height="1200" loading="lazy" decoding="async" /></div>
-      </div>
-      <div class="contact" id="contacto" tabindex="-1">
-        <a class="button button-outline contact-button" href="https://www.instagram.com/felialej_/" target="_blank" rel="noopener noreferrer" aria-label="Contacto con Felialej por Instagram">Contacto<svg class="icon" aria-hidden="true"><use href="#icon-arrow" /></svg></a>
-        <div class="social-links" aria-label="Redes sociales">
-          <a href="https://www.instagram.com/felialej_/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-instagram" /></svg>Instagram</a>
-          <a href="https://www.tiktok.com/@felialej/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-tiktok" /></svg>TikTok</a>
-          <a href="https://www.youtube.com/@FelialejOficial" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-youtube" /></svg>YouTube</a>
+      <h2 class="section-title" id="about-title">Detrás de todo</h2>
+      <div class="bio-layout">
+        <div class="bio-copy">
+          <p>Artista colombiano nacido en Villavicencio, Colombia, con inicios musicales en 2020, quién, tras el tiempo disponible en pandemia, y la curiosidad de tocar un piano que permanecía olvidado en su casa, empieza a recibir clases de este intrumento y técnica vocal.</p>
+          <p>Como dato curioso, una tarde al escuchar <em>Si estuviésemos juntos</em>  de bad bunny, descubrió, que canciones con atmósfera y rítmo pueden hacer sentir al que la escucha de una manera distinta, y, motivado por esto, empieza a verse interesado en crear, y, es allí, cuando entra la producción musical a su vida.</p>
+          <p>Tras muchos años de aprendizajes y errores, empieza su carrera de la mano de <a href="https://www.instagram.com/neutrality_records?avpt=Nm5reGY0MjZ2M3U=" target="_blank" rel="noopener noreferrer">Neutrality Records</a>, elevando su calidad musical y rítmica un paso más allá, con intención de hacer sentir a quién escuche.</p>
+        </div>
+        <div class="bio-media">
+          <div class="about-visual"><img class="about-portrait" src="assets/img/optimized/portrait-bw-900.webp" srcset="assets/img/optimized/portrait-bw-480.webp 480w, assets/img/optimized/portrait-bw-900.webp 900w" sizes="(min-width: 388px) 340px, calc(100vw - 44px)" alt="Felialej de perfil con gafas y chaqueta negra, retratado en blanco y negro" width="900" height="1200" loading="lazy" decoding="async" /></div>
+          <div class="contact" id="contacto" tabindex="-1">
+            <a class="button button-outline contact-button" href="https://www.instagram.com/felialej_/" target="_blank" rel="noopener noreferrer" aria-label="Contacto con Felialej por Instagram">Contacto<svg class="icon" aria-hidden="true"><use href="#icon-arrow" /></svg></a>
+            <div class="social-links" aria-label="Redes sociales">
+              <a href="https://www.instagram.com/felialej_/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-instagram" /></svg>Instagram</a>
+              <a href="https://www.tiktok.com/@felialej/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-tiktok" /></svg>TikTok</a>
+              <a href="https://www.youtube.com/@FelialejOficial" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-youtube" /></svg>YouTube</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
